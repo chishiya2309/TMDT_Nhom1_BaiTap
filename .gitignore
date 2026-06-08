@@ -1,0 +1,13 @@
+backend/target/
+frontend/dist/
+frontend/node_modules/
+frontend/*.tsbuildinfo
+frontend/vite.config.d.ts
+frontend/vite.config.js
+frontend/vite-dev.log
+frontend/vite-dev.err
+
+.idea/
+.vscode/
+*.log
+*.tmp

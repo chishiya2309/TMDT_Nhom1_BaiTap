@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: mini-ecommerce
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/mini_ecommerce}
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:change-this-demo-secret-to-a-long-random-value}
+    expiration-ms: ${JWT_EXPIRATION_MS:86400000}
